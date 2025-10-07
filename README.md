@@ -2,7 +2,7 @@
 
 Run [FFmpeg](https://ffmpeg.org/documentation.html) on [Google Cloud Platform](https://cloud.google.com/docs/overview) to process video and audio files efficiently at scale.
 This repository provides step-by-step guides, example commands, and ready-to-use scripts to help you set up a Google Cloud project, launch a VM, install FFmpeg, and process media files in the cloud.
-
+For a more deatailed guide, see [this]() article.
 ---
 
 ## 🚀 Overview
